@@ -649,6 +649,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:08.930Z"
+            },
+            {
+              "node_type": "item",
+              "title": "paramonych/wod-builder",
+              "description": "Production workout-builder client for the OpenCoach platform in TypeScript, Cycle.js and xstream, with camera, speech, audio, WebAPI and other drivers",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 593670300,
+                "language": "TypeScript",
+                "license": null,
+                "last_commit": "2026-11-14T15:51:30Z",
+                "open_issues": 0,
+                "owner": "paramonych",
+                "repo": "wod-builder",
+                "stars": 1,
+                "topics": []
+              },
+              "first_seen": "2026-11-30T22:53:30.772Z"
             }
           ],
           "description": null,
@@ -1270,8 +1291,8 @@
                 "id": 108122031,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-20T12:58:55Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-30T16:06:43Z",
+                "open_issues": 32,
                 "owner": "unhappychoice",
                 "repo": "cycle-pusher",
                 "stars": 11,
@@ -2348,7 +2369,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:17:02.947Z",
+    "last_updated": "2026-11-30T22:53:30.772Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Cycle.js resources",
@@ -2356,14 +2377,14 @@
       "id": 38357107,
       "language": null,
       "license": null,
-      "last_commit": "2026-09-28T07:19:54Z",
-      "open_issues": 2,
+      "last_commit": "2026-11-30T07:06:18Z",
+      "open_issues": 1,
       "owner": "cyclejs-community",
       "repo": "awesome-cyclejs",
       "stars": 821,
       "topics": []
     },
-    "original_repository_sha": "97d6547b46b738f74ce60500a66b881a49552a8b",
+    "original_repository_sha": "b86ccdbd568f2cc6fa0491be88cc52901793b430",
     "enhanced_repository": "enhansome/enhansome-cyclejs",
     "enhanced_repository_description": null,
     "title": "Awesome cyclejs with stars"
